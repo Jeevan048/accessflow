@@ -1,3 +1,9 @@
+## Live Deployment
+- **Frontend (Vercel):** https://accessflow-vert.vercel.app
+- **Backend REST API (Render):** https://accessflow-b5bn.onrender.com/api/requests
+- **Source Code:** https://github.com/Jeevan048/accessflow
+
+*(Note: The Render backend runs on a free tier and may take 30–50 seconds to cold-start on the first request after 15 minutes of inactivity.)*
 # AccessFlow — Internal Tool Access Request & Audit Portal
 AccessFlow is a full-stack internal governance portal where employees raise access requests for company tools (**GitHub**, **AWS**, **Slack**, or **Google Workspace**), managers review and approve or reject pending requests with mandatory rejection reasons, and an immutable audit trail logs every decision for compliance review.
 ## 1. Tech Stack
